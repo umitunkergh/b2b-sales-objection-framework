@@ -1,0 +1,81 @@
+{
+  "framework": "Değer Odaklı Satış® & MAGNET Modeli®",
+  "author": "Ümit ÜNKER",
+  "orcid": "https://orcid.org/0000-0001-5544-0474",
+  "canonical_url": "https://iknalens.umitunker.com/?lang=en",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "price_budget",
+      "name": "Price & Budget",
+      "en_example": "Your price is too high compared to other quotes we received.",
+      "tr_example": "Fiyatınız aldığımız diğer tekliflere göre çok yüksek.",
+      "psychological_barrier": "Unclear value-to-cost ratio; buyer evaluates price in isolation from measurable business impact.",
+      "magnet_phase": "N - Net Değer (Net Value)",
+      "value_reframe_question": "When you compare the investment against the monthly cost of keeping the current problem unsolved, which gap feels larger for your team?"
+    },
+    {
+      "id": "existing_vendor",
+      "name": "Existing Vendor / Loyalty",
+      "en_example": "We already work with another provider and we are happy with them.",
+      "tr_example": "Zaten çalıştığımız bir tedarikçi var ve memnunuz.",
+      "psychological_barrier": "Switching friction and fear of disrupting a predictable relationship.",
+      "magnet_phase": "A - Anlamlandırma (Meaning)",
+      "value_reframe_question": "If you kept your current provider exactly as they are for the next 12 months, what is the one area you wish they solved faster or better?"
+    },
+    {
+      "id": "timing_deferral",
+      "name": "Timing & Deferral",
+      "en_example": "We do not have the bandwidth right now, let's revisit next quarter.",
+      "tr_example": "Şu an gündemimiz çok yoğun, gelecek çeyrekte tekrar konuşalım.",
+      "psychological_barrier": "Low perceived urgency; problem is not yet framed as an active cost.",
+      "magnet_phase": "M - Merak & Teşhis (Curiosity & Diagnosis)",
+      "value_reframe_question": "What specific metric or milestone will change between today and next quarter that would make this easier to prioritize then?"
+    },
+    {
+      "id": "authority_committee",
+      "name": "Authority & Buying Committee",
+      "en_example": "I need to run this by our CFO and leadership team before deciding.",
+      "tr_example": "Karar vermeden önce bunu CFO ve yönetim ekibiyle paylaşmam gerekiyor.",
+      "psychological_barrier": "Internal political risk and fear of championing a decision without peer backing.",
+      "magnet_phase": "G - Güven & Kanıt (Trust & Proof)",
+      "value_reframe_question": "When your CFO looks at this proposal for the first time, which single number or risk concern will they ask you about first?"
+    },
+    {
+      "id": "status_quo",
+      "name": "Status Quo Bias",
+      "en_example": "Our current process works well enough; changing tools takes too much effort.",
+      "tr_example": "Mevcut sürecimiz işimizi görüyor; yeni bir sisteme geçmek çok zahmetli.",
+      "psychological_barrier": "Effort aversion and uncertainty about team adoption.",
+      "magnet_phase": "E - Eylem Planı (Action Plan)",
+      "value_reframe_question": "If onboarding took less than one afternoon with zero disruption to daily operations, would the current process still be your preferred option?"
+    },
+    {
+      "id": "trust_risk",
+      "name": "Trust & Execution Risk",
+      "en_example": "We tried a similar solution before and our team stopped using it after two weeks.",
+      "tr_example": "Daha önce benzer bir çözüm denedik ama ekip iki hafta sonra kullanmayı bıraktı.",
+      "psychological_barrier": "Fear of repeating a visible past failure.",
+      "magnet_phase": "G - Güven & Kanıt (Trust & Proof)",
+      "value_reframe_question": "Looking back at that previous rollout, was the gap in the tool itself or in how it fit into your team's daily workflow?"
+    },
+    {
+      "id": "scope_fit",
+      "name": "Scope & Technical Fit",
+      "en_example": "Our industry is very specific; I am not sure this applies to our sales cycle.",
+      "tr_example": "Bizim sektörümüz çok özel; bu yaklaşımın bizim satış döngümüze uyacağından emin değilim.",
+      "psychological_barrier": "Skepticism toward generic frameworks that ignore domain nuance.",
+      "magnet_phase": "A - Anlamlandırma (Meaning)",
+      "value_reframe_question": "Which step in your current sales cycle creates the most friction when buyers compare you against lower-priced alternatives?"
+    },
+    {
+      "id": "proposal_stall",
+      "name": "Proposal Stall",
+      "en_example": "Just send me a proposal by email and I will review it when I get a chance.",
+      "tr_example": "Siz teklifi e-posta ile gönderin, ben fırsat bulunca incelerim.",
+      "psychological_barrier": "Polite brush-off to exit the conversation without commitment.",
+      "magnet_phase": "T - Taahhüt & Takip (Commitment & Follow-up)",
+      "value_reframe_question": "I would be glad to send a tailored summary; so I don't send irrelevant options, which two criteria matter most for your decision?"
+    }
+  ]
+}

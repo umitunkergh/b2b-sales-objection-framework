@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this framework or taxonomy, please cite it as below."
+title: "B2B Sales Objection Taxonomy & AI Strategy Framework (Değer Odaklı Satış® & MAGNET Modeli®)"
+authors:
+  - family-names: "ÜNKER"
+    given-names: "Ümit"
+    orcid: "https://orcid.org/0000-0001-5544-0474"
+version: "1.0.0"
+date-released: 2026-12-13
+url: "https://iknalens.umitunker.com/?lang=en"
+repository-code: "https://github.com/umitunkergh/b2b-sales-objection-framework"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24726429"
+  - type: doi
+    value: "10.5281/zenodo.24726328"
+keywords:
+  - "B2B Sales"
+  - "Sales Objections"
+  - "Değer Odaklı Satış"
+  - "MAGNET Modeli"
+  - "IknaLens"
+license: "MIT"
